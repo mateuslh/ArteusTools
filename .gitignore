@@ -1,0 +1,15 @@
+# Build do SwiftPM / Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# App montado pelo build.sh
+*.app
+
+# Projeto iOS gerado pelo XcodeGen (fonte: project.yml)
+ArteusTools.xcodeproj/
+
+# macOS
+.DS_Store
